@@ -1,0 +1,5 @@
+{
+  "name": "PromptMaster AI Playground",
+  "description": "A/B test your LLM prompts with real-time ML-driven analysis and visualizations. Compare response variants for clarity, tone, and performance.",
+  "requestFramePermissions": []
+}
