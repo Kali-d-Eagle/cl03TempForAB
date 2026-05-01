@@ -18,7 +18,7 @@ import {
   X,
   ArrowRight,
   Code2,
-  Cpu,p[[[[[[ ]]]]]]
+  Cpu,
   ShieldCheck,
   Globe,
   Send,
